@@ -1,0 +1,34 @@
+US:
+Massachusetts Institute of Technology
+Stanford University
+Carnegie Mellon University
+University of California, Berkeley
+Harvard University
+Clarkson University
+Georgia Institute of Technology
+California Institute of Technology
+State University of New York
+
+Canada:
+University of Toronto
+McGill University
+
+Singapore:
+National University of Singapore
+Nanyang Technological University
+
+China
+Tsinghua University
+Peking University
+
+Japan:
+The University of Tokyo
+
+UK:
+University of Oxford
+
+France:
+Université Grenoble Alpes
+
+Switzerland:
+ETH Zurich

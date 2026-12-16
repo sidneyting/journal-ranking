@@ -1,0 +1,6 @@
+2-Year Mean Citedness
+h-index
+i10-index
+SCImago Journal Rank (SJR)
+Scopus CiteScore
+Journal Impact Factor (JIF)

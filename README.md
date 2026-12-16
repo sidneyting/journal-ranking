@@ -7,9 +7,11 @@ The analysis is organized in a single notebook `data_mining.ipynb` with code cel
 
 <div align="center">
   <figure>
-    <img src="workflow.png" alt="Notebook Workflow">
+    <img src="docs/workflow.png" alt="Notebook Workflow">
   </figure>
 </div>
+
+You may find a list of the [research institutions](docs/institutions.txt) and [publication metrics](docs/metrics.txt) covered in this study. "Aspirational" authors are those faculty listed [here](docs/aspir.txt). Medical journals are excluded.
 
 
 ## Objectives
