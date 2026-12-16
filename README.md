@@ -18,7 +18,7 @@ You may find a list of the [research institutions](docs/institutions.txt) and [p
 
 These are the study's driving questions, accompanied by the sections in the notebook where they are addressed.
 
-1. **Research University Rankings**
+1. **Research Institution Rankings**
    - (6.1) Which research institutions publish the most in data analysis?
    - (6.2) Which research institutions have the most faculty publications in *Nature*, *Science*, or *PNAS*?
 
