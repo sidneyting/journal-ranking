@@ -1,0 +1,82 @@
+Alessandro Abate
+Mahmoud Abo Khamis
+Jonathan Barrett
+Michael Benedikt
+Sara Bernardini
+Reuben Binns
+Markus Brill
+Michael Bronstein
+Alfonso Bueno-Orovio
+Anisoara Calinescu
+Alessandra Cavarra
+Vincent Cheval
+Ronnie Clark
+Christian Coester
+Graham Cormode
+Sadie Creese
+Bernardo Cuenca Grau
+Jim Davies
+Giuseppe De Giacomo
+Ivan Flechais
+Yarin Gal
+Andreas Galanis
+Yicheng Gao
+David Gavaghan
+Jeremy Gibbons
+Stefano Gogioso
+Leslie Ann Goldberg
+Paul Goldberg
+Michael Goldsmith
+Christoph Haase
+Hamed Haddadi
+Christopher Hargreaves
+Matty Hoban
+Ian Horrocks
+Marina Jirotka
+Varun Kanade
+David Kay
+Andrew D. Ker
+Sandra Kiefer
+Stefan Kiefer
+Aleks Kissinger
+Bartek Klin
+Elias Koutsoupias
+Shan Luo
+Jeffrey Mak
+Andrew Markham
+Andrew Martin
+Ivan Martinovic
+Tom Melham
+Peter Minary
+Boris Motik
+Andrzej Murawski
+Ana Namburete
+Hanno Nickau
+David Parker
+Thomas Pasquier
+Joe Pitt-Francis
+Christopher Pulte
+Kasper Rasmussen
+Blanca Rodriguez
+Alex Rogers
+Christian Rupprecht
+Rahul Santhanam
+Nigel Shadbolt
+Zev Shirazi
+Andrew Simpson
+Misha Sra
+Sam Staton
+Sergii Strelchuk
+Nicholas Teh
+Niki Trigoni
+Gareth Tyson
+Mark van der Wilk
+Max Van Kleek
+Irina Voiculescu
+Hongkai Wen
+Jonathan Whiteley
+Michael Wooldridge
+James Worrell
+Nobuko Yoshida
+Irwin Zaid
+Standa Živný

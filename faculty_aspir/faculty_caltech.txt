@@ -1,0 +1,133 @@
+Yaser S. Abu-Mostafa
+Jess F. Adkins
+Aaron Ames
+Animashree Anandkumar
+José E. Andrade
+Domniki Asimaki
+Harry A. Atwater, Jr.
+Joanna M. Austin
+Jean-Philippe Avouac
+Jane Bae
+Alan H. Barr
+Paul M. Bellan
+Marco Bernardi
+Kaushik Bhattacharya
+Adam Blank
+Guillaume Blanquart
+Katherine L. Bouman
+John F. Brady
+Oscar P. Bruno
+Joel W. Burdick
+Venkat Chandrasekaran
+Soon-Jo Chung
+Tim Colonius
+John O. Dabiri
+Chiara Daraio
+Michael H. Dickinson
+Paul E. Dimotakis
+Michelle Effros
+Azita Emami
+Joseph Falson
+Andrei Faraon
+Richard C. Flagan
+Xiaojing Fu
+Brent Fultz
+Wei Gao
+Glen George
+Morteza Gharib
+Georgia Gkioxari
+William A. Goddard, III
+Julia R. Greer
+Fred Y. Hadaegh
+Ali Hajimiri
+Babak Hassibi
+Franca Hoffmann
+Thomas Y. Hou
+Julian M. Humml
+Melany L. Hunt
+Smruthi Karthikeyan
+Monica Kohler
+Victoria Kostina
+Nadia Lapusta
+Jared R. Leadbetter
+Lin Lin
+Steven Low
+Adrian Lozano-Duran
+Urmila Mahadev
+Alireza Marandi
+Matilde Marcolli
+Eric V. Mazumdar
+Dan Meiron
+Michael Mello
+Austin Minnich
+Mohammad Mirhosseini
+Richard M. Murray
+Hillary Mushkin
+Stevan Nadj-Perge
+Nga Lee Ng
+Gunter Niemeyer
+Ethan Ordentlich
+Houman Owhadi
+Lior Pachter
+Oskar J. Painter
+Sergio Pellegrino
+Pietro Perona
+Rob Phillips
+Niles A. Pierce
+Dale I. Pullin
+Guruswami Ravichandran
+Ares J. Rosakis
+Michael L. Roukes
+John E. Sader
+Axel Scherer
+Tapio Schneider
+Peter Schroeder
+Leonard J. Schulman
+Keith C. Schwab
+Angkur J. D. Shaikeea
+Mikhail G. Shapiro
+Athanassios G. Siapas
+Andrew Stuart
+Yu-Chong Tai
+Sandra M. Troian
+Joel A. Tropp
+Christopher Umans
+Kerry J. Vahala
+P. P. Vaidyanathan
+Michael Vanier
+Lihong Wang
+Michael Watkins
+Paul O. Wennberg
+Adam Wierman
+Erik Winfree
+Kewen Wu
+Changhuei Yang
+Amnon Yariv
+Yisong Yue
+Anqi Zhang
+Konstantin Zuev
+James L. Beck
+Christopher E. Brennen
+Norman H. Brooks
+Jehoshua Bruck
+Kanianthra M. Chandy
+John Doyle
+James P. Eisenstein
+Charles Elachi
+Thomas E. Everhart
+Katherine Faber
+John F. Hall
+Thomas H. Heaton
+Michael R. Hoffmann
+Hans G. Hornung
+Paul C. Jennings
+William L. Johnson
+Wolfgang Knauss
+Anthony Leonard
+E. J. List
+Alain J. Martin
+Carver Mead
+Michael Ortiz
+David B. Rutledge
+John H. Seinfeld
+Joseph E. Shepherd

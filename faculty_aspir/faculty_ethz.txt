@@ -1,0 +1,43 @@
+Konrad Schindler
+Bryan T. Adey
+Ioannis Anastasopoulos
+Ueli Angst
+Robert Boes
+Ingo Burgert
+Linard Cantieni
+Eleni Chatzi
+Francesco Corman
+Catherine De Wolf
+Daniel Farinotti
+Robert J. Flatt
+Johan Gaume
+Adrienne Grêt-Regamey
+Guillaume Habert
+Irena Hajnsek
+Eva Heinen
+Stefanie Hellweg
+Lorenz Hurni
+David Kammer
+David Kaufmann
+Walter Kaufmann
+Max Maurer
+Eberhard Morgenroth
+Paola Passalacqua
+Alexander Puzrin
+Martin Raubal
+Benedikt Soja
+Roman Stocker
+Bozidar Stojadinovic
+Bruno Sudret
+Andreas Taras
+Jing Wang
+Ulrich Alois Weidmann
+Andreas Wieser
+Andrea Frangi
+Joaquin Jimenez-Martinez
+João Paulo Leitão Correia
+Pietro Lura
+Peter Molnar
+Stephan Pfister
+Michael Plötze
+Kai M. Udert

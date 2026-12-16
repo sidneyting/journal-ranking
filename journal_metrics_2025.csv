@@ -1,75 +1,91 @@
-Journal,Issn,2yr_mean_citedness,h_index,i10_index,Q_SJR,SJR,JIF,JIF_wo_self_cite
-Chaos An Interdisciplinary Journal of Nonlinear Science,1054-1500;1089-7682;1527-2443,3.92,167,5122,Q1,0.797,3.3,2.7
-Fractals,0218-348X;1793-6543,6.29,209,10158,Q1,0.6,2.9,2.2
-Mathematics,2227-7390,0.79,351,7985,Q2,0.497,2.3,2.1
-Journal of Statistical Physics,0022-4715;1572-9613,1.7,230,6336,Q2,0.544,1.1,1.0
-The Journal of the Acoustical Society of America,0001-4966;1520-8524;1520-9024,0.84,409,30257,Q1,0.67,2.6,2.0
-PLoS ONE,1932-6203,4.32,653,249093,Q1,0.726,2.8,2.7
-Nature Communications,2041-1723,20.74,794,75696,Q1,4.904,18.1,17.5
-PRX Quantum,2691-3399,18.71,131,1232,Q1,5.222,12.3,11.2
-IEEE Transactions on Network Science and Engineering,2327-4697;2334-329X,8.43,110,1701,Q1,1.875,7.3,6.8
-The Annals of Statistics,0090-5364;2168-8966,9.74,373,5316,Q1,3.697,3.7,3.3
-IEEE Transactions on Fuzzy Systems,1063-6706;1941-0034,10.59,263,4515,Q1,3.121,10.2,9.2
-Nature Human Behaviour,2397-3374,18.75,206,1501,Q1,4.896,17.5,17.2
-Information Sciences,0020-0255;1872-6291,7.43,298,13039,Q1,1.507,6.0,5.7
-Nature,0028-0836;1476-4687,21.53,1981,125316,Q1,19.713,56.1,55.3
-IEEE Journal on Selected Areas in Information Theory,2641-8770,4.02,49,215,Q1,1.352,2.3,2.3
-Physical Review Research,2643-1564,5.23,132,5649,Q1,1.387,4.0,3.7
-Journal of Colloid and Interface Science,0021-9797;1095-7103,9.9,391,37876,Q1,1.642,9.6,9.0
-Colloids and Surfaces A Physicochemical and Engineering Aspects,0927-7757;1873-4359,6.04,244,21577,Q1,0.866,5.4,5.0
-Mathematical Programming,0025-5610;1436-4646,4.75,269,3944,Q1,2.111,2.1,1.9
-IEEE Access,2169-3536,8.37,430,62397,Q1,0.884,4.2,3.8
-APSIPA Transactions on Signal and Information Processing,2048-7703,5.33,47,145,Q2,0.587,2.1,2.1
-Computers and Education Artificial Intelligence,2666-920X,64.97,151,518,Q1,7.083,23.4,21.9
-Proceedings of the ACM on Programming Languages,2475-1421,6.61,100,1383,Q1,0.928,3.3,2.0
-Daedalus,0011-5266;1548-6192,3.62,99,786,Q1,0.81,1.8,1.7
-Knowledge-Based Systems,0950-7051;1872-7409,10.47,238,8278,Q1,1.753,8.0,7.0
-Communications in Mathematical Physics,0010-3616;1432-0916,5.33,360,10167,Q1,1.254,2.9,2.6
-International Journal of Intelligent Systems,0884-8173;1098-111X,8.13,143,1993,Q1,0.903,4.8,4.7
-IEEE Robotics and Automation Letters,2377-3766;2377-3774,8.07,196,6902,Q1,1.589,5.3,4.6
-Computer Graphics Forum,0167-7055;1467-8659,4.15,190,3958,Q1,0.954,2.6,2.4
-IEEE Transactions on Cybernetics,2168-2267;2168-2275,11.84,255,5383,Q1,3.724,11.3,9.5
-IEEE Transactions on Information Theory,0018-9448;1557-9654,4.25,472,13295,Q1,1.323,2.6,2.0
-Carbon,0008-6223;1873-3891,11.52,403,20279,Q1,2.185,12.7,11.9
-Chemical Science,2041-6520;2041-6539,8.14,293,14597,Q1,2.011,8.1,7.7
-Science,0036-8075;0193-4511;1095-9203,22.27,1875,87877,Q1,10.948,47.3,46.9
-Engineering Applications of Artificial Intelligence,0952-1976;1873-6769,12.02,204,7954,Q1,1.782,9.0,8.0
-Applied Surface Science,0169-4332;1873-5584,6.81,288,47024,Q1,1.117,6.6,6.3
-ACM Transactions on Graphics,0730-0301;1557-7368,25.92,355,5031,Q1,5.633,13.0,11.6
-Ecosphere,2150-8925,3.53,137,3483,Q1,1.095,3.0,2.9
-IEEE Transactions on Evolutionary Computation,1089-778X;1941-0026,11.54,261,1842,Q1,3.045,15.9,14.0
-The International Journal of Robotics Research,0278-3649;1741-3176,14.51,286,2588,Q1,2.022,7.7,7.3
-Applied Sciences,2076-3417,4.86,267,38846,Q2,0.555,2.9,2.7
-Nonlinear Dynamics,0924-090X;1573-269X,6.23,180,9766,Q1,1.104,5.7,4.9
-Operations Research,0030-364X;1526-5463,5.85,331,5574,Q1,3.759,3.0,2.8
-Nippon Onkyo Gakkaishi/Acoustical science and technology/Nihon Onkyo Gakkaishi,0369-4232;1346-3969;1347-5177;2186-859X;2432-2040,0.96,49,389,Q3,0.213,0.9,0.7
-Proceedings of the ACM on Measurement and Analysis of Computing Systems,2476-1249,6.06,50,279,Q1,0.874,3.4,3.1
-Innovation and Emerging Technologies,2737-5994;2810-9007,4.33,13,16,Q2,0.407,2.3,2.2
-IEICE Transactions on Information and Systems,0916-8532;1745-1361,1.18,72,1542,Q3,0.237,0.8,0.7
-IEEE Transactions on Robotics,1552-3098;1546-1904;1941-0468,15.41,254,3035,Q1,3.257,11.1,10.3
-Journal of the ACM,0004-5411;1557-735X,7.07,327,2578,Q1,1.372,3.0,3.0
-IEEE Transactions on Industrial Informatics,1551-3203;1941-0050,10.39,273,7282,Q1,2.983,9.8,9.1
-Journal of Fluids Engineering,0098-2202;1528-901X,2.32,169,3973,Q2,0.492,2.3,2.0
-Methods in Ecology and Evolution,2041-210X,6.89,248,2280,Q1,2.606,5.7,5.4
-Reliability Engineering & System Safety,0951-8320;1879-0836,15.84,248,8125,Q1,2.838,13.7,9.1
-IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems,0278-0070;1937-4151,4.78,201,5468,Q1,0.928,3.6,3.3
-Communications of the ACM,0001-0782;1557-7317,5.28,485,7652,Q1,1.54,7.1,6.9
-Langmuir,0743-7463;1520-5827,4.68,453,46752,Q1,0.758,4.4,4.0
-IEEE/ACM Transactions on Audio Speech and Language Processing,2329-9290;2329-9304,10.64,136,2084,Q1,0.884,5.2,5.2
-Journal of Learning Analytics,1929-7750,8.0,67,333,Q1,0.911,3.4,3.0
-Patterns,2666-3899,16.88,98,578,Q1,2.066,10.8,10.6
-Sensors,1424-8220,6.76,376,48576,Q1,0.802,4.0,3.7
-Proceedings of the VLDB Endowment,2150-8097,9.69,226,3552,Q1,1.767,3.8,2.7
-Applied Intelligence,0924-669X;1573-7497,4.76,142,4217,Q2,0.889,3.5,3.2
-Computer Methods in Applied Mechanics and Engineering,0045-7825;1879-2138,9.4,348,11870,Q1,2.323,7.6,6.5
-Expert Systems with Applications,0957-4174;1873-6793,13.16,386,21470,Q1,1.939,9.4,8.5
-Waste Management,0956-053X;1879-2456,8.94,316,8854,Q1,1.591,7.2,6.8
-Proceedings of the ACM on Human-Computer Interaction,2573-0142,8.96,139,2540,Q2,0.498,4.9,3.7
-Chaos Solitons & Fractals,0960-0779;1873-2887,6.29,209,10158,Q1,1.123,5.7,4.9
-Information Fusion,1566-2535;1872-6305,24.53,237,2877,Q1,4.197,17.4,15.7
-Proceedings of the National Academy of Sciences,0027-8424;1091-6490,10.67,1262,147817,Q1,3.283,9.5,9.2
-IEEE Transactions on Systems Man and Cybernetics Systems,2168-2216;2168-2232,8.71,193,4330,Q1,2.806,8.4,7.5
-Physica A Statistical Mechanics and its Applications,0378-4371;1873-2119,4.11,252,17174,Q2,0.647,3.3,2.8
-ACS Nano,1936-0851;1936-086X,17.73,586,24532,Q1,4.102,17.3,16.7
-Speech Communication,0167-6393;1872-7182,4.26,167,2006,Q1,0.6,2.9,2.7
-Science Advances,2375-2548,16.61,405,15955,Q1,4.534,13.9,13.6
+Journal,Issn,2yr_mean_citedness,h_index,i10_index,Q_SJR,SJR,CiteScore
+Environmental Research,0013-9351;1096-0953,9.77,279,16412,Q1,1.836,16.5
+Accident Analysis & Prevention,0001-4575;1879-2057,9.37,289,7430,Q1,1.997,12.1
+The Astrophysical Journal,0004-637X;1538-4357,6.69,777,104338,Q1,2.188,9.0
+Matter,2590-2385;2590-2393,10.93,160,1537,Q1,4.959,26.3
+Science Advances,2375-2548,16.63,409,16180,Q1,4.534,19.0
+IEEE Transactions on Neural Networks and Learning Systems,2162-237X;2162-2388,13.14,268,6588,Q1,3.153,23.7
+The Astronomical Journal,0004-6256;1538-3881,6.64,388,17215,Q1,1.966,8.6
+IET Conference Proceedings,2732-4494,0.62,28,319,Q4,0.14,0.5
+Atmospheric measurement techniques,1867-1381;1867-8548,5.65,182,4150,Q1,1.355,6.2
+IEEE Transactions on Information Theory,0018-9448;1557-9654,4.29,469,13256,Q1,1.323,5.5
+Remote Sensing of Environment,0034-4257;1879-0704,14.27,501,10029,Q1,4.266,22.8
+Climate of the past,1814-9324;1814-9332,5.5,144,1797,Q1,1.733,6.3
+Transactions on machine learning research,2835-8856,18.17,150,1688,Q2,0.744,3.8
+IEEE Access,2169-3536,8.58,442,63802,Q1,0.884,9.3
+Frontiers in Earth Science,2296-6463,2.66,111,3957,Q2,0.606,4.9
+The European Physical Journal C,1434-6044;1434-6052,5.93,305,14577,Q1,1.161,7.7
+Physical Review Research,2643-1564,5.18,133,5799,Q1,1.387,6.6
+Digital Discovery,2635-098X,8.55,61,557,Q1,1.492,8.2
+neural information processing systems,1049-5258,27.3,733,22926,-,2.149,20.0
+Land,2073-445X,5.03,126,6524,Q1,0.775,6.4
+Physical Review C,0556-2813;1089-490X;1538-4497;2469-9985;2469-9993;2470-0002,3.88,309,31301,Q1,1.12,5.9
+Science,0036-8075;0193-4511;1095-9203,22.26,1894,84712,Q1,10.948,44.6
+Journal of Geodesy,0949-7714;1432-1394,4.91,154,2076,Q1,1.477,7.6
+Nature Sustainability,2398-9629,26.0,238,1256,Q1,7.896,44.1
+IEEE Transactions on Network Science and Engineering,2327-4697;2334-329X,8.46,110,1732,Q1,1.875,14.3
+Applied Surface Science,0169-4332;1873-5584,6.8,291,47356,Q1,1.117,13.3
+Geoscientific model development,1991-959X;1991-9603,7.36,225,3143,Q1,2.134,8.8
+Water Resources Research,0043-1397;1944-7973,7.51,462,18159,Q1,1.778,9.2
+Atmospheric Pollution Research,1309-1042,4.65,99,1899,Q1,1.041,7.3
+Interspeech (USB),2308-457X,5.21,213,8414,-,0.481,4.5
+Mathematics,2227-7390,3.7,136,9015,Q2,0.497,5.4
+Journal of Development Effectiveness,1943-9407;1943-9342,2.32,61,251,Q2,0.352,2.1
+Nonlinear Dynamics,0924-090X;1573-269X,6.27,182,9838,Q1,1.104,9.4
+IEEE Transactions on Cybernetics,2168-2267;2168-2275,11.89,257,5390,Q1,3.724,28.2
+Environmental Research Letters,1748-9326,6.55,293,7431,Q1,1.933,9.3
+Atmospheric Research,0169-8095;1873-2895,5.18,187,5617,Q1,1.447,8.6
+Science Bulletin,2095-9273;2095-9281,9.92,167,3450,Q1,2.573,19.4
+International Journal of Applied Earth Observation and Geoinformation,0303-2434;1569-8432;1872-826X,10.09,192,4088,Q1,2.177,14.6
+IEICE Transactions on Information and Systems,0916-8532;1745-1361,1.21,70,1550,Q3,0.237,1.9
+Aerosol and Air Quality Research,1680-8584;2071-1409,4.07,107,2270,Q2,0.76,5.9
+Physical review. D/Physical review. D.,2470-0010;2470-0029;2470-0037,0.0,635,56078,Q1,1.272,9.0
+ACM Transactions on Graphics,0730-0301;1557-7368,26.22,349,4998,Q1,5.633,21.6
+Journal of Geophysical Research Earth Surface,2169-9003;2169-9011,4.7,121,1646,Q1,1.437,6.6
+Proceedings of the National Academy of Sciences,0027-8424;1091-6490,10.7,1281,147699,Q1,3.283,14.7
+Carbon,0008-6223;1873-3891,11.55,408,20284,Q1,2.185,21.5
+IEEE/ACM Transactions on Audio Speech and Language Processing,2329-9290;2329-9304,10.86,138,2116,Q1,0.884,14.5
+Journal of Instrumentation,1748-0221,2.13,144,4082,Q3,0.388,2.3
+IEEE Robotics and Automation Letters,2377-3766;2377-3774,8.21,203,7117,Q1,1.589,10.5
+Environmental Pollution,0269-7491;1873-6424,8.68,417,23093,Q1,2.022,15.1
+The Cryosphere,1994-0416;1994-0424,7.35,181,2816,Q1,2.277,7.7
+Communications of the ACM,0001-0782;1557-7317,5.39,489,7509,Q1,1.54,14.1
+Atmospheric chemistry and physics,1680-7316;1680-7324,8.22,360,14051,Q1,2.274,9.7
+Environment International,0160-4120;1873-6750,12.14,353,9158,Q1,3.058,19.0
+IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS),2153-0858,4.81,253,14917,-,0.697,3.7
+Chaos Solitons & Fractals,0960-0779;1873-2887,6.32,211,10248,Q1,1.123,9.5
+Chemosphere,0045-6535;1879-1298,7.88,415,40975,Q1,1.648,21.1
+Wellcome Open Research,2398-502X,1.95,82,886,Q3,0.457,2.2
+Proceedings - IEEE International Conference on Robotics and Automation/Proceedings,1050-4729;2577-087X,9.06,341,20672,-,1.274,7.2
+IEEE Transactions on Systems Man and Cybernetics Systems,2168-2216;2168-2232,8.7,194,4371,Q1,2.806,17.8
+Earth system science data,1866-3508;1866-3516,17.74,197,1770,Q1,7.199,19.2
+Proceedings of the ACM on Measurement and Analysis of Computing Systems,2476-1249,6.27,54,284,Q1,0.874,6.6
+Physics Letters B,0370-2693;1873-2445,5.69,519,45362,Q1,1.249,8.0
+International Joint Conference on Neural Networks (IJCNN),2161-4407,2.12,174,6714,-,0.252,2.0
+The Science of The Total Environment,0048-9697;1879-1026,9.95,535,67640,Q1,2.043,18.8
+Information Sciences,0020-0255;1872-6291,7.51,302,13133,Q1,1.507,14.6
+Knowledge-Based Systems,0950-7051;1872-7409,10.57,242,8382,Q1,1.753,13.7
+APSIPA Transactions on Signal and Information Processing,2048-7703,5.41,46,150,Q2,0.587,6.9
+Physical Review Letters,0031-9007;1079-7114;1092-0145,11.86,1086,125645,Q1,2.79,14.2
+Proceedings of the AAAI Conference on Artificial Intelligence,2159-5399;2374-3468,14.26,382,14726,-,1.545,5.6
+IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems,0278-0070;1937-4151,4.76,200,5470,Q1,0.928,7.2
+Nature,0028-0836;1476-4687,21.58,1984,117700,Q1,19.713,77.7
+Earth Planets and Space,1343-8832;1880-5981,3.64,117,2965,Q1,0.862,5.1
+Journal of Geophysical Research Atmospheres,0148-0227;2156-2202;2169-897X;2169-8996,4.6,690,78345,Q1,1.561,6.0
+Astronomy and Astrophysics,0004-6361;1432-0746,7.49,443,44165,Q1,2.052,8.6
+Nature Geoscience,1752-0894;1752-0908,15.55,370,3109,Q1,6.141,27.3
+Nature Communications,2041-1723,20.81,790,76510,Q1,4.904,24.3
+Nippon Onkyo Gakkaishi/Acoustical science and technology/Nihon Onkyo Gakkaishi,0369-4232;1346-3969;1347-5177;2186-859X;2432-2040,1.0,50,405,Q3,0.213,1.4
+GIScience & Remote Sensing,1548-1603;1943-7226,8.24,94,923,Q1,1.808,11.9
+Proceedings of the ACM on Programming Languages,2475-1421,6.72,102,1419,Q1,0.928,5.3
+Geophysical Research Letters,0094-8276;1944-8007,5.94,454,42011,Q1,1.949,8.1
+Journal of Glaciology,0022-1430;1727-5652,3.64,204,3955,Q1,1.231,5.7
+Indoor Air,0905-6947;1600-0668,3.92,173,1871,Q1,0.857,9.9
+Engineering Applications of Artificial Intelligence,0952-1976;1873-6769,12.14,207,8139,Q1,1.782,11.7
+Earth Surface Dynamics,2196-632X;2196-6311,4.1,76,540,Q1,1.165,5.4
+Journal of Colloid and Interface Science,0021-9797;1095-7103,9.88,387,37906,Q1,1.642,18.3
+The Astrophysical Journal Letters,2041-8205;2041-8213,13.42,282,9579,Q1,3.878,16.6
+Environmental Science & Technology,0013-936X;1520-5851,12.89,643,43308,Q1,3.776,18.9
+Journal of High Energy Physics,1029-8479;1126-6708;1127-2236,6.42,453,37534,Q2,0.702,9.0
+Atmospheric Environment,1352-2310;1873-2844,4.7,355,17543,Q1,1.252,7.4
+IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,1063-6919;2332-564X;2575-7075,45.41,911,23354,-,6.466,49.1
